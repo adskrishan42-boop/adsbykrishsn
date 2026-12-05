@@ -1,0 +1,568 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#031512">
+<title>KRISHAN ADS AGENCY | Bot Tracking System</title>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1587033019777692');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1587033019777692&ev=PageView&noscript=1">
+</noscript>
+
+<style>
+:root {
+--bg:#031512;
+--mint:#19e6b4;
+--pink:#ec3999;
+--blue:#2f8bff;
+--muted:#a9c9c4;
+}
+
+* {
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html {scroll-behavior:smooth;}
+
+body {
+min-height:100vh;
+font-family:Arial,sans-serif;
+color:white;
+background:
+radial-gradient(circle at 10% 5%,#19e6b42c,transparent 30%),
+radial-gradient(circle at 92% 35%,#2f8bff25,transparent 32%),
+linear-gradient(145deg,#031512,#020b12,#04161c);
+}
+
+.wrap {
+width:min(1100px,calc(100% - 36px));
+margin:auto;
+}
+
+.hero {
+min-height:100vh;
+display:grid;
+place-items:center;
+padding:45px 0;
+}
+
+.hero-card {
+width:min(600px,100%);
+padding:34px 26px;
+text-align:center;
+border:1px solid #19e6b455;
+border-radius:30px;
+background:linear-gradient(145deg,#062828ed,#030f14f5);
+box-shadow:0 24px 80px #0009;
+}
+
+.badge {
+display:inline-block;
+padding:8px 15px;
+margin-bottom:22px;
+border:1px solid #19e6b466;
+border-radius:30px;
+color:var(--mint);
+font-size:11px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.logo {
+width:170px;
+height:170px;
+object-fit:contain;
+display:block;
+margin:0 auto 20px;
+border-radius:20px;
+filter:drop-shadow(0 0 20px #ec399944);
+}
+
+h1 {
+font-size:clamp(29px,6vw,43px);
+margin-bottom:14px;
+background:linear-gradient(90deg,white,#ec69b0,#68b5ff);
+color:transparent;
+background-clip:text;
+}
+
+.sub {
+max-width:470px;
+margin:0 auto 22px;
+color:var(--muted);
+font-size:15px;
+line-height:1.7;
+}
+
+.members {
+display:inline-block;
+margin-bottom:22px;
+padding:7px 15px;
+border:1px solid #ec399966;
+border-radius:30px;
+color:#ffc8e6;
+font-size:12px;
+font-weight:bold;
+}
+
+.btn {
+display:flex;
+align-items:center;
+justify-content:center;
+width:100%;
+min-height:58px;
+margin-bottom:13px;
+padding:15px;
+border:1px solid #ffffff55;
+border-radius:16px;
+color:#031512;
+background:linear-gradient(105deg,#ec3999,#2f8bff);
+font-size:15px;
+font-weight:900;
+text-decoration:none;
+transition:.25s;
+}
+
+.btn:hover {transform:translateY(-3px);}
+
+.whatsapp {
+color:white;
+background:linear-gradient(105deg,#128c48,#20c875);
+}
+
+.features-mini {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:9px;
+margin-top:22px;
+}
+
+.mini {
+padding:13px 5px;
+border:1px solid #ec399944;
+border-radius:13px;
+background:#ffffff08;
+}
+
+.mini b {
+display:block;
+color:#ec69b0;
+}
+
+.mini span {
+color:var(--muted);
+font-size:9px;
+font-weight:bold;
+}
+
+.scroll-hint {
+color:#7aa6a2;
+font-size:12px;
+margin-top:24px;
+}
+
+section {padding:70px 0;}
+
+.section-head {
+max-width:720px;
+margin:0 auto 34px;
+text-align:center;
+}
+
+.eyebrow {
+color:var(--mint);
+font-size:11px;
+letter-spacing:2px;
+font-weight:900;
+margin-bottom:10px;
+}
+
+h2 {
+font-size:clamp(26px,4vw,38px);
+line-height:1.2;
+margin-bottom:13px;
+}
+
+.section-head p {
+color:var(--muted);
+font-size:15px;
+line-height:1.7;
+}
+
+.grid {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:16px;
+}
+
+.info-card {
+padding:23px;
+border:1px solid #19e6b444;
+border-radius:20px;
+background:linear-gradient(145deg,#07272be0,#020f13);
+}
+
+.icon {
+width:42px;
+height:42px;
+display:grid;
+place-items:center;
+border-radius:13px;
+margin-bottom:15px;
+background:#19e6b41b;
+color:var(--mint);
+font-size:20px;
+}
+
+.info-card h3 {
+font-size:17px;
+margin-bottom:8px;
+}
+
+.info-card p {
+color:var(--muted);
+font-size:13px;
+line-height:1.7;
+}
+
+.flow {
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:12px;
+counter-reset:step;
+}
+
+.step {
+padding:22px 17px;
+border:1px solid #19e6b444;
+border-radius:18px;
+background:#062221b8;
+}
+
+.step:before {
+counter-increment:step;
+content:"0" counter(step);
+display:block;
+color:var(--mint);
+font-weight:bold;
+margin-bottom:12px;
+}
+
+.step h3 {font-size:15px;margin-bottom:6px;}
+
+.step p {
+color:var(--muted);
+font-size:12px;
+line-height:1.7;
+}
+
+.highlight {
+padding:30px;
+border:1px solid #2f8bff55;
+border-radius:22px;
+background:linear-gradient(110deg,#0b3540cc,#10203bcc);
+text-align:center;
+}
+
+.highlight strong {color:var(--mint);}
+
+.note {
+max-width:820px;
+margin:16px auto 0;
+color:#8eaaa7;
+font-size:11px;
+text-align:center;
+line-height:1.7;
+}
+
+.cta {
+text-align:center;
+padding:35px 24px;
+border:1px solid #19e6b444;
+border-radius:24px;
+background:#062221b8;
+}
+
+.cta p {
+color:var(--muted);
+margin:8px auto 20px;
+max-width:620px;
+}
+
+.cta .btn {
+max-width:420px;
+margin:10px auto;
+}
+
+footer {
+padding:26px 0 35px;
+text-align:center;
+color:#7aa6a2;
+font-size:11px;
+border-top:1px solid #19e6b422;
+}
+
+@media(max-width:760px) {
+.grid {grid-template-columns:repeat(2,1fr);}
+.flow {grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:520px) {
+.hero {min-height:auto;padding:35px 0;}
+.hero-card {padding:28px 18px;}
+.logo {width:145px;height:145px;}
+.grid,.flow {grid-template-columns:1fr;}
+section {padding:52px 0;}
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<!-- ORIGINAL LANDING PAGE -->
+<section class="hero" id="home">
+<div class="wrap" style="display:flex;justify-content:center">
+<div class="hero-card">
+
+<div class="badge">⚡ KRISHAN ADS AGENCY ⚡</div>
+
+<img
+src="https://krishanads-eight.vercel.app/logo.png"
+alt="Krishan Ads Agency Logo"
+class="logo">
+
+<h1>KRISHAN ADS AGENCY</h1>
+
+<p class="sub">
+I Make Your Business Look Good.<br>
+Welcome to Krishan Ads Agency!
+</p>
+
+<div class="members">WELCOME TO OUR COMMUNITY</div>
+
+<a class="btn"
+href="https://t.me/+g-21jaJ2VTQ0NDk1"
+target="_blank"
+rel="noopener noreferrer">
+✈ JOIN TELEGRAM CHANNEL
+</a>
+
+<a class="btn whatsapp"
+href="https://walink.me/rkj7qf"
+target="_blank"
+rel="noopener noreferrer">
+☎ WHATSAPP AD
+</a>
+
+<div class="features-mini">
+<div class="mini"><b>ADS</b><span>SERVICES</span></div>
+<div class="mini"><b>INSTANT</b><span>SUPPORT</span></div>
+<div class="mini"><b>24/7</b><span>CONNECT</span></div>
+</div>
+
+<p class="scroll-hint">↓ Explore our Bot Tracking System ↓</p>
+
+</div>
+</div>
+</section>
+
+<!-- BOT TRACKING SYSTEM -->
+<section id="tracking">
+<div class="wrap">
+
+<div class="section-head">
+<div class="eyebrow">OUR NEW SYSTEM</div>
+<h2>AI-ASSISTED TELEGRAM BOT TRACKING SYSTEM</h2>
+<p>
+Campaign measurement ko zyada transparent banane ke liye
+designed tracking workflow — website activity, Telegram actions
+aur Meta events ko structured way mein monitor karein.
+</p>
+</div>
+
+<div class="grid">
+
+<div class="info-card">
+<div class="icon">🎯</div>
+<h3>Cleaner Click Tracking</h3>
+<p>
+Repeated, suspicious ya incomplete activity ko identify
+karne mein madad. Reporting events ko organize kiya jata hai.
+</p>
+</div>
+
+<div class="info-card">
+<div class="icon">🔗</div>
+<h3>Telegram Event Monitoring</h3>
+<p>
+Landing page visits se lekar Telegram button interactions
+tak available events ka flow monitor karein.
+</p>
+</div>
+
+<div class="info-card">
+<div class="icon">📊</div>
+<h3>Meta Pixel Integration</h3>
+<p>
+Supported website events ko Meta Pixel ke through send
+kiya ja sakta hai.
+</p>
+</div>
+
+<div class="info-card">
+<div class="icon">🛡️</div>
+<h3>Invalid Activity Checks</h3>
+<p>
+Bot-like patterns aur duplicate interactions ke liye checks
+ka use karke low-quality traffic ko spot karein.
+</p>
+</div>
+
+<div class="info-card">
+<div class="icon">⚡</div>
+<h3>Fast Event Processing</h3>
+<p>
+Configured tracking workflow events ko process aur forward
+karne ke liye banaya gaya hai.
+</p>
+</div>
+
+<div class="info-card">
+<div class="icon">📈</div>
+<h3>Campaign Insights</h3>
+<p>
+Website visits, button clicks aur Telegram activity ko
+alag-alag samajhne mein madad.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+<div class="wrap">
+
+<div class="section-head">
+<div class="eyebrow">HOW IT WORKS</div>
+<h2>TRACKING FLOW</h2>
+<p>
+Campaign interactions ko measurable events mein organize
+karne ka structured process.
+</p>
+</div>
+
+<div class="flow">
+
+<div class="step">
+<h3>Website Visit</h3>
+<p>Visitor landing page open karta hai aur page-view event record hota hai.</p>
+</div>
+
+<div class="step">
+<h3>Button Interaction</h3>
+<p>Telegram ya WhatsApp button interaction ko configured event ke roop mein track kiya ja sakta hai.</p>
+</div>
+
+<div class="step">
+<h3>Telegram Action</h3>
+<p>Telegram join/request activity ko available Telegram data se separately verify kiya jata hai.</p>
+</div>
+
+<div class="step">
+<h3>Event Review</h3>
+<p>Available records ko compare karke reporting differences review ki ja sakti hain.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- REPORTING -->
+<section>
+<div class="wrap">
+
+<div class="highlight">
+<div class="eyebrow">TRANSPARENT REPORTING</div>
+<h2>ONE CLEAR VIEW OF YOUR CAMPAIGN</h2>
+<p>
+Example: agar 100 Telegram join requests receive hoti hain,
+system available Telegram records ko website aur Meta event
+reports ke saath <strong>compare</strong> karne mein madad kar sakta hai.
+</p>
+</div>
+
+<p class="note">
+Important: Telegram join requests, website button clicks aur
+Meta-reported events alag metrics hain. Inka count hamesha 1:1
+match ho, iski guarantee nahi di ja sakti. Browser privacy,
+consent, ad blockers aur platform rules ke kaaran reporting differ
+kar sakti hai.
+</p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<div class="wrap">
+
+<div class="cta">
+<div class="eyebrow">KRISHAN ADS AGENCY</div>
+<h2>READY TO IMPROVE YOUR CAMPAIGN TRACKING?</h2>
+
+<p>
+Bot Tracking System aur advertising services ke baare mein
+details ke liye hamare Telegram channel ya WhatsApp par connect karein.
+</p>
+
+<a class="btn"
+href="https://t.me/+g-21jaJ2VTQ0NDk1"
+target="_blank"
+rel="noopener noreferrer">
+✈ JOIN TELEGRAM CHANNEL
+</a>
+
+<a class="btn whatsapp"
+href="https://walink.me/rkj7qf"
+target="_blank"
+rel="noopener noreferrer">
+☎ WHATSAPP AD
+</a>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+Opens Telegram or WhatsApp<br>
+© KRISHAN ADS AGENCY
+</div>
+</footer>
+
+</body>
+</html>
